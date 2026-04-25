@@ -1,0 +1,5 @@
+module RubyWasm
+  class Build
+    def initialize: () -> void
+  end
+end
